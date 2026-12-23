@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Widyan Ferdiansyah | Web Developer and Designer</title>
+<meta name="description" content="Web developer and designer from Jombang, East Java. Websites, web apps, logos, posters, and UI/UX design for small businesses.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Muhammad Widyan Ferdiansyah | Web Developer and Designer">
+<meta property="og:description" content="I design it. I build it. Websites, web apps, logos, posters, and UI/UX design for small businesses.">
+<meta property="og:image" content="https://portofolio-ferdisain.vercel.app/assets/og.png">
+<meta property="og:url" content="https://portofolio-ferdisain.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0e0f">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<script>
+(function () {
+  var l = 'en';
+  try {
+    var s = localStorage.getItem('lang');
+    if (s === 'id' || s === 'en') { l = s; }
+    else if ((navigator.language || '').toLowerCase().indexOf('id') === 0) { l = 'id'; }
+  } catch (e) {}
+  var h = document.documentElement;
+  h.setAttribute('data-lang', l);
+  h.lang = l;
+})();
+function imgFail(i) {
+  var a = i.getAttribute('data-alt');
+  if (a && i.getAttribute('data-tried') !== '1') { i.setAttribute('data-tried', '1'); i.src = a; }
+  else { i.classList.add('img-fail'); }
+}
+</script>
+<style>
+:root{--bg:#0e0e0f;--panel:#18181a;--panel2:#202023;--line:#3b3b40;--acc:#f2f2f3;--text:#fff;--soft:#d0d0d5;--muted:#9a9aa2;--r:14px;--max:1160px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.card{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+[hidden]{display:none!important}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.display{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.04;margin:0}
+html[data-lang="en"] .l-id{display:none}
+html[data-lang="id"] .l-en{display:none}
+.skip{position:absolute;left:-999px;top:8px;background:var(--acc);color:var(--bg);padding:8px 14px;border-radius:8px;z-index:200;font-weight:700}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:rgba(14,14,15,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(59,59,64,.7)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{font-family:Anton,Impact,sans-serif;font-size:24px;text-decoration:none;letter-spacing:.03em}
+.brand span{color:var(--acc)}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;color:var(--soft);font-weight:500;font-size:15px}
+nav a:hover{color:var(--acc)}
+.actions{display:flex;align-items:center;gap:12px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--soft);padding:6px 13px;font:600 13px Inter,sans-serif;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--acc);color:var(--bg)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:999px;padding:7px 14px;font:600 14px Inter,sans-serif;cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--acc);transition:transform .15s;cursor:pointer;font-family:inherit;font-size:16px}
+.btn.primary{background:var(--acc);color:var(--bg)}
+.btn.ghost{background:none;color:var(--text)}
+.btn:hover{transform:translateY(-2px)}
+.btn.small{padding:8px 18px;font-size:14px}
+@media(max-width:860px){
+  nav{display:none;position:absolute;left:0;right:0;top:68px;background:var(--bg);border-bottom:1px solid var(--line)}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:8px 24px 16px}
+  nav li a{display:block;padding:12px 0}
+  .menu-btn{display:inline-block}
+  .hide-sm{display:none}
+}
+
+/* hero */
+.hero{padding:84px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.avail{display:inline-flex;gap:10px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.3);color:var(--acc);padding:6px 16px;border-radius:999px;font-size:14px;font-weight:600;margin:0 0 22px}
+.avail i{width:8px;height:8px;border-radius:50%;background:#ffffff;display:inline-block}
+.hero h1{font-size:clamp(56px,9.5vw,132px)}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.lead{font-size:clamp(17px,2vw,20px);color:var(--soft);max-width:34em;margin:26px 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.stats{display:flex;gap:40px;margin:44px 0 0;padding:0;list-style:none;flex-wrap:wrap}
+.stats b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:44px;line-height:1;color:var(--acc)}
+.stats span{color:var(--muted);font-size:14px}
+.portrait{aspect-ratio:1/1;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+.portrait img{width:100%;height:100%;object-fit:cover}
+@media(max-width:860px){.hero{padding-top:48px}.hero-grid{grid-template-columns:1fr;gap:36px}.portrait{max-width:340px}}
+.img-fail{visibility:hidden}
+
+/* sections */
+section{padding:84px 0;border-top:1px solid rgba(59,59,64,.6)}
+.sec-head{max-width:46em;margin-bottom:40px}
+.sec-head h2{font-size:clamp(42px,6vw,76px)}
+.sec-head p{color:var(--soft);margin:14px 0 0;font-size:18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:24px}
+.card{background:var(--panel);border:1px solid rgba(59,59,64,.9);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;text-align:left;color:inherit;text-decoration:none;font:inherit;padding:0;transition:transform .15s,border-color .15s}
+.card:hover{border-color:var(--acc)}
+.card>img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.card .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card h3{margin:0;font-size:22px;line-height:1.25}
+.card p{margin:0;color:var(--soft);font-size:15px}
+ul.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{border:1px solid rgba(255,255,255,.38);border-radius:999px;padding:3px 13px;font-size:13px;font-weight:600}
+.links{display:flex;gap:18px;margin-top:auto;padding-top:6px;flex-wrap:wrap}
+.links a{color:var(--acc);font-weight:700;text-decoration:none;border-bottom:2px solid transparent}
+.links a:hover{border-color:var(--acc)}
+.more{margin-top:64px}
+.more h3{font-size:34px;margin-bottom:18px}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:1.1fr 2fr auto;gap:28px;padding:22px 0;border-bottom:1px solid var(--line);align-items:start}
+.row h4{margin:0 0 10px;font-size:18px}
+.row p{margin:0;color:var(--soft);font-size:15px}
+.row .links{margin:0;padding:0}
+@media(max-width:860px){.row{grid-template-columns:1fr;gap:10px}}
+
+/* design */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+.flt{background:none;border:1px solid var(--line);color:var(--soft);border-radius:999px;padding:8px 18px;font:600 14px Inter,sans-serif;cursor:pointer}
+.flt[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.work{cursor:pointer;width:100%}
+.work .thumb{display:block;aspect-ratio:4/3;overflow:hidden;background:#0a0a0b}
+.work .thumb img{width:100%;height:100%;object-fit:cover}
+.work .body{padding:16px 20px 20px;display:flex;flex-direction:column;gap:6px}
+.tag{color:var(--acc);font-size:13px;font-weight:700;letter-spacing:.04em}
+.collab{margin-top:64px}
+.collab h3{font-size:34px;margin-bottom:18px}
+.collab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.collab figure{margin:0}
+.collab img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);border:1px solid var(--line);background:#0a0a0b}
+.collab figcaption{margin-top:10px;color:var(--soft);font-size:14px}
+.collab small{color:var(--muted)}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(4,4,5,.9);display:none;align-items:center;justify-content:center;padding:20px;z-index:100}
+.modal.open{display:flex}
+.modal-box{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);max-width:1000px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:1.1fr 1fr}
+.modal .shot{background:#0a0a0b;display:flex;align-items:center;justify-content:center}
+.modal .shot img{width:100%;height:auto;max-height:88vh;object-fit:contain}
+.modal-info{padding:30px}
+.modal-info h3{font-size:38px;margin:6px 0 14px}
+.modal-info h4{margin:22px 0 8px;color:var(--muted);font-size:13px;font-weight:700;letter-spacing:.06em}
+.modal-info p{color:var(--soft)}
+ul.plain{margin:0;padding-left:20px;color:var(--soft)}
+.close{position:absolute;top:12px;right:12px;z-index:2;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:999px;width:40px;height:40px;font-size:22px;cursor:pointer}
+@media(max-width:760px){.modal-box{grid-template-columns:1fr}.modal-info{padding:22px}}
+
+/* skills */
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:56px}
+.two h3{font-size:30px;margin-bottom:18px}
+.services{list-style:none;margin:0;padding:0}
+.services li{padding:18px 0;border-bottom:1px solid var(--line)}
+.services li:first-child{border-top:1px solid var(--line)}
+.services strong{display:block;font-size:18px}
+.services span.d{color:var(--soft);font-size:15px}
+.tool-group+.tool-group{margin-top:30px}
+.tool-group h4{margin:0 0 12px;color:var(--muted);font-size:13px;letter-spacing:.06em}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:56px;padding:0;list-style:none}
+.steps li{border:1px solid var(--line);border-radius:var(--r);padding:20px;background:var(--panel)}
+.steps strong{display:block;font-size:18px;margin-bottom:6px}
+.steps span{color:var(--soft);font-size:15px}
+@media(max-width:860px){.two{grid-template-columns:1fr;gap:40px}}
+
+/* about + contact */
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:56px}
+.about p{color:var(--soft);font-size:18px;margin:0 0 18px}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{padding:16px 0;border-bottom:1px solid var(--line)}
+.timeline li:first-child{border-top:1px solid var(--line)}
+.timeline .when{color:var(--acc);font-weight:700;font-size:14px}
+.timeline strong{display:block}
+.timeline span.s{color:var(--soft);font-size:15px}
+@media(max-width:860px){.about{grid-template-columns:1fr;gap:36px}}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.contact-grid p{color:var(--soft);font-size:18px;margin:14px 0 24px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.place{margin-top:26px;color:var(--muted);font-size:15px}
+form.msg{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:grid;gap:16px}
+form.msg h3{margin:0;font-size:28px}
+label{display:grid;gap:6px;font-weight:600;font-size:14px;color:var(--soft)}
+input,select,textarea{font:inherit;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:12px 14px;width:100%}
+textarea{min-height:130px;resize:vertical}
+.hint{font-size:13px;color:var(--muted);margin:0}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr;gap:36px}}
+footer{padding:36px 0;border-top:1px solid rgba(59,59,64,.6);color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Muhammad Widyan Ferdiansyah","jobTitle":"Web Developer and Designer","url":"https://portofolio-ferdisain.vercel.app/","sameAs":["https://github.com/frexxdzy870-spec","https://contra.com/muhammad_widyan_ferdian_w940bsn0","https://fastwork.com/user/xl7tvw"],"address":{"@type":"PostalAddress","addressLocality":"Jombang","addressRegion":"East Java","addressCountry":"ID"}}
+</script>
+</head>
+<body id="top">
+<a class="skip" href="#work"><span class="l-en">Skip to content</span><span class="l-id">Lewati ke konten</span></a>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Home">WIDYAN<span>.</span></a>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#work"><span class="l-en">Code</span><span class="l-id">Kode</span></a></li>
+        <li><a href="#design"><span class="l-en">Design</span><span class="l-id">Desain</span></a></li>
+        <li><a href="#skills"><span class="l-en">Services</span><span class="l-id">Layanan</span></a></li>
+        <li><a href="#about"><span class="l-en">About</span><span class="l-id">Tentang</span></a></li>
+        <li><a href="#contact"><span class="l-en">Contact</span><span class="l-id">Kontak</span></a></li>
+      </ul>
+    </nav>
+    <div class="actions">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-setlang="en" aria-pressed="true">EN</button>
+        <button type="button" data-setlang="id" aria-pressed="false">ID</button>
+      </div>
+      <a class="btn primary small hide-sm" href="https://contra.com/muhammad_widyan_ferdian_w940bsn0" target="_blank" rel="noopener"><span class="l-en">Hire me</span><span class="l-id">Pekerjakan saya</span></a>
+      <button class="menu-btn" id="navBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="border-top:0">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="avail"><i></i><span class="l-en">Available for new projects</span><span class="l-id">Terbuka untuk proyek baru</span></p>
+      <h1 class="display">
+        <span class="l-en">I design it.<br><em>I build it.</em></span>
+        <span class="l-id">Dari desain<br><em>sampai kode.</em></span>
+      </h1>
+      <p class="lead"><span class="l-en">Web developer and designer from Jombang, East Java. I build websites and web apps for small businesses, and I design the logos, posters, and interfaces that go with them.</span><span class="l-id">Web developer dan desainer dari Jombang, Jawa Timur. Saya membangun website dan aplikasi web untuk usaha kecil, sekaligus mendesain logo, poster, dan antarmuka yang menyertainya.</span></p>
+      <div class="cta">
+        <a class="btn primary" href="https://contra.com/muhammad_widyan_ferdian_w940bsn0" target="_blank" rel="noopener"><span class="l-en">Hire me on Contra</span><span class="l-id">Pekerjakan saya di Contra</span></a>
+        <a class="btn ghost" href="#work"><span class="l-en">See my work</span><span class="l-id">Lihat karya saya</span></a>
+      </div>
+      <ul class="stats">
+        <li><b>11</b><span><span class="l-en">coded projects</span><span class="l-id">proyek kode</span></span></li>
+        <li><b>6</b><span><span class="l-en">design works</span><span class="l-id">karya desain</span></span></li>
+        <li><b>Figma</b><span><span class="l-en">to working code</span><span class="l-id">sampai kode berjalan</span></span></li>
+      </ul>
+    </div>
+    <div class="portrait"><img src="https://i.ibb.co.com/5x23b91m/Our-Vision-co.png" alt="Illustrated portrait of Widyan" width="640" height="640" referrerpolicy="no-referrer" onerror="imgFail(this)"></div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="display"><span class="l-en">Code I've built</span><span class="l-id">Kode yang saya bangun</span></h2>
+      <p><span class="l-en">Real tools for real small businesses, plus a few experiments. Every project has its source code on GitHub.</span><span class="l-id">Alat nyata untuk usaha kecil, ditambah beberapa eksperimen. Setiap proyek punya kode sumber di GitHub.</span></p>
+    </div>
+    <div class="cards">
+<article class="card"><img src="assets/pos.webp" alt="Coffee Shop POS System preview" width="1200" height="675" loading="lazy"><div class="body"><h3>Coffee Shop POS System</h3><p><span class="l-en">A cashier web app built for a real coffee shop: shifts, menu by category, cash and QRIS checkout, sales statistics, a recap sent to WhatsApp, and an admin page.</span><span class="l-id">Aplikasi kasir web untuk kedai kopi sungguhan: shift kasir, menu per kategori, pembayaran tunai dan QRIS, statistik penjualan, rekap ke WhatsApp, dan halaman admin.</span></p><ul class="chips"><li>HTML</li><li>Tailwind CSS</li><li>JavaScript</li></ul><div class="links"><a href="https://kasir-simple-sahaja.vercel.app" target="_blank" rel="noopener"><span class="l-en">Live demo</span><span class="l-id">Demo langsung</span> &rarr;</a><a href="https://github.com/frexxdzy870-spec/Kasir-Simple-Sahaja" target="_blank" rel="noopener"><span class="l-en">Source code</span><span class="l-id">Kode sumber</span> &rarr;</a></div></div></article>
+<article class="card"><img src="assets/gaming-gear.webp" alt="Gaming Gear Online Store preview" width="1200" height="675" loading="lazy"><div class="body"><h3>Gaming Gear Online Store</h3><p><span class="l-en">A storefront where I designed the interface and built it as a working shop: catalog with filters and search, color variants, cart, checkout, order history, and invoices.</span><span class="l-id">Toko online yang antarmukanya saya desain sendiri lalu saya bangun sampai berfungsi: katalog dengan filter dan pencarian, varian warna, keranjang, checkout, riwayat pesanan, dan invoice.</span></p><ul class="chips"><li>React</li><li>Tailwind CSS</li><li>JavaScript</li></ul><div class="links"><a href="https://frexxdzy-gaming-gear.vercel.app" target="_blank" rel="noopener"><span class="l-en">Live demo</span><span class="l-id">Demo langsung</span> &rarr;</a><a href="https://github.com/frexxdzy870-spec/frexxdzy-gaming-gear" target="_blank" rel="noopener"><span class="l-en">Source code</span><span class="l-id">Kode sumber</span> &rarr;</a></div></div></article>
+<article class="card"><img src="assets/mrr.webp" alt="SaaS MRR Calculator preview" width="1200" height="675" loading="lazy"><div class="body"><h3>SaaS MRR Calculator</h3><p><span class="l-en">An interactive calculator that projects monthly recurring revenue, LTV, and churn over 12 months. Results and the chart update as you change the numbers.</span><span class="l-id">Kalkulator interaktif yang memproyeksikan pendapatan berulang bulanan (MRR), LTV, dan churn selama 12 bulan. Hasil dan grafik berubah saat angka diubah.</span></p><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><div class="links"><a href="https://saas-mrr-calculator-indol.vercel.app" target="_blank" rel="noopener"><span class="l-en">Live demo</span><span class="l-id">Demo langsung</span> &rarr;</a><a href="https://github.com/frexxdzy870-spec/saas-mrr-calculator" target="_blank" rel="noopener"><span class="l-en">Source code</span><span class="l-id">Kode sumber</span> &rarr;</a></div></div></article>
+<article class="card"><img src="assets/hpp.webp" alt="HPP and Pricing Calculator preview" width="1200" height="675" loading="lazy"><div class="body"><h3>HPP and Pricing Calculator</h3><p><span class="l-en">A cost and pricing calculator for food and beverage businesses: ingredients, cost per portion, and profit and margin for any selling price.</span><span class="l-id">Kalkulator HPP dan harga jual untuk usaha makanan dan minuman: bahan baku, biaya per porsi, serta laba dan margin untuk setiap harga jual.</span></p><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><div class="links"><a href="https://hitung-hpp-usaha.vercel.app" target="_blank" rel="noopener"><span class="l-en">Live demo</span><span class="l-id">Demo langsung</span> &rarr;</a><a href="https://github.com/frexxdzy870-spec/Hitung-HPP-Usaha" target="_blank" rel="noopener"><span class="l-en">Source code</span><span class="l-id">Kode sumber</span> &rarr;</a></div></div></article>
+<article class="card"><img src="assets/krs.webp" alt="Student KRS Desktop App preview" width="1200" height="675" loading="lazy"><div class="body"><h3>Student KRS Desktop App</h3><p><span class="l-en">A desktop app for student records, courses, schedules, and KRS printing. It blocks duplicate courses, schedule clashes, and loads over 24 credits.</span><span class="l-id">Aplikasi desktop untuk data mahasiswa, mata kuliah, jadwal, dan cetak KRS. Aplikasi menolak mata kuliah ganda, jadwal bentrok, dan beban di atas 24 SKS.</span></p><ul class="chips"><li>Java Swing</li><li>MySQL</li><li>Maven</li></ul><div class="links"><a href="https://github.com/frexxdzy870-spec/Siakad-Cetak-KRS-Mahasiswa" target="_blank" rel="noopener"><span class="l-en">Source code</span><span class="l-id">Kode sumber</span> &rarr;</a></div></div></article>
+<article class="card"><img src="assets/php-site.webp" alt="Coffee Shop Website preview" width="1200" height="675" loading="lazy"><div class="body"><h3>Coffee Shop Website</h3><p><span class="l-en">A multi-page PHP website for a coffee shop, with a public site and an admin area.</span><span class="l-id">Website PHP multi-halaman untuk kedai kopi, dengan situs publik dan area admin.</span></p><ul class="chips"><li>PHP</li><li>HTML</li><li>CSS</li></ul><div class="links"><a href="https://github.com/frexxdzy870-spec/Kedai-kopi-sahaja" target="_blank" rel="noopener"><span class="l-en">Source code</span><span class="l-id">Kode sumber</span> &rarr;</a></div></div></article>
+    </div>
+    <div class="more">
+      <h3 class="display"><span class="l-en">More projects</span><span class="l-id">Proyek lainnya</span></h3>
+      <div class="rows">
+<div class="row"><div><h4>Waroeng University POS</h4><ul class="chips"><li>HTML</li><li>JavaScript</li><li>Supabase</li></ul></div><p><span class="l-en">A web point-of-sale app for a small food business, with online data storage.</span><span class="l-id">Aplikasi kasir web untuk usaha makanan kecil, dengan penyimpanan data online.</span></p><div class="links"><a href="https://waroenguniversity.vercel.app" target="_blank" rel="noopener"><span class="l-en">Live demo</span><span class="l-id">Demo langsung</span> &rarr;</a><a href="https://github.com/frexxdzy870-spec/POS-Waroeng-university" target="_blank" rel="noopener"><span class="l-en">Source code</span><span class="l-id">Kode sumber</span> &rarr;</a></div></div>
+<div class="row"><div><h4>Digitron Tech Market</h4><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div><p><span class="l-en">An online electronics store front end with a product catalog.</span><span class="l-id">Tampilan toko elektronik online dengan katalog produk.</span></p><div class="links"><a href="https://digitron-tech-market.vercel.app" target="_blank" rel="noopener"><span class="l-en">Live demo</span><span class="l-id">Demo langsung</span> &rarr;</a><a href="https://github.com/frexxdzy870-spec/Digitron-tech-market-" target="_blank" rel="noopener"><span class="l-en">Source code</span><span class="l-id">Kode sumber</span> &rarr;</a></div></div>
+<div class="row"><div><h4>POS Sahaja (Python)</h4><ul class="chips"><li>Python</li><li>Streamlit</li><li>Supabase</li></ul></div><p><span class="l-en">A Streamlit point-of-sale app with cashier login and attendance, stock management, and sales reports.</span><span class="l-id">Aplikasi kasir Streamlit dengan login dan absen kasir, manajemen stok, dan laporan penjualan.</span></p><div class="links"><a href="https://github.com/frexxdzy870-spec/Aplikasi-Kasir-Sahaja" target="_blank" rel="noopener"><span class="l-en">Source code</span><span class="l-id">Kode sumber</span> &rarr;</a></div></div>
+<div class="row"><div><h4>Warehouse Stock App</h4><ul class="chips"><li>Python</li><li>Streamlit</li><li>Pandas</li></ul></div><p><span class="l-en">An inventory app with role-based login, low-stock alerts, product registration, stock in and out updates, and an automatic transaction log.</span><span class="l-id">Aplikasi inventaris dengan login berbasis peran, peringatan stok menipis, registrasi produk, update stok masuk dan keluar, serta log transaksi otomatis.</span></p><div class="links"><a href="https://github.com/frexxdzy870-spec/Gudang-Stock-Epidemi-Kopi" target="_blank" rel="noopener"><span class="l-en">Source code</span><span class="l-id">Kode sumber</span> &rarr;</a></div></div>
+<div class="row"><div><h4>Warehouse Inventory (first version)</h4><ul class="chips"><li>Python</li><li>Streamlit</li><li>Pandas</li></ul></div><p><span class="l-en">Stock in, stock out, stock overview, and history tabs with role-based login.</span><span class="l-id">Tab stok masuk, stok keluar, ringkasan stok, dan riwayat dengan login berbasis peran.</span></p><div class="links"><a href="https://github.com/frexxdzy870-spec/Gudang-Epidemi" target="_blank" rel="noopener"><span class="l-en">Source code</span><span class="l-id">Kode sumber</span> &rarr;</a></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="design">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="display"><span class="l-en">Design work</span><span class="l-id">Karya desain</span></h2>
+      <p><span class="l-en">Logos, posters, vector illustration, and interfaces. Click a piece to see the details.</span><span class="l-id">Logo, poster, ilustrasi vektor, dan antarmuka. Klik sebuah karya untuk melihat detailnya.</span></p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter">
+      <button type="button" class="flt" data-filter="all" aria-pressed="true"><span class="l-en">All</span><span class="l-id">Semua</span></button>
+      <button type="button" class="flt" data-filter="digital-art" aria-pressed="false"><span class="l-en">Digital art</span><span class="l-id">Seni digital</span></button>
+      <button type="button" class="flt" data-filter="poster-logo" aria-pressed="false"><span class="l-en">Poster and logo</span><span class="l-id">Poster dan logo</span></button>
+      <button type="button" class="flt" data-filter="mockup" aria-pressed="false">Mockup</button>
+      <button type="button" class="flt" data-filter="ui-ux" aria-pressed="false">UI/UX</button>
+    </div>
+    <div class="cards" id="works">
+<button class="card work" type="button" data-cat="digital-art" data-open="d-bali" aria-label="Balinese Leak and Barong Vector Art"><span class="thumb"><img src="https://i.ibb.co.com/Jw26t4bn/Tanpa-judul-Konten-Twitter.png" data-alt="https://i.ibb.co.com/Jw26t4bn/Tanpa-judul-Konten-Twitter.png5" alt="Balinese Leak and Barong Vector Art" width="800" height="600" loading="lazy" referrerpolicy="no-referrer" onerror="imgFail(this)"></span><span class="body"><span class="tag">2024</span><strong>Balinese Leak and Barong Vector Art</strong></span></button>
+<button class="card work" type="button" data-cat="poster-logo" data-open="d-firmino" aria-label="Dynamic Sports Poster Collage"><span class="thumb"><img src="https://i.ibb.co.com/d0Sx1bdL/2.png" data-alt="" alt="Dynamic Sports Poster Collage" width="800" height="600" loading="lazy" referrerpolicy="no-referrer" onerror="imgFail(this)"></span><span class="body"><span class="tag">2025</span><strong>Dynamic Sports Poster Collage</strong></span></button>
+<button class="card work" type="button" data-cat="mockup" data-open="d-cup" aria-label="Cultural Cup Packaging Mockup"><span class="thumb"><img src="https://i.ibb.co.com/n8k9d212/4.png" data-alt="" alt="Cultural Cup Packaging Mockup" width="800" height="600" loading="lazy" referrerpolicy="no-referrer" onerror="imgFail(this)"></span><span class="body"><span class="tag">2026</span><strong>Cultural Cup Packaging Mockup</strong></span></button>
+<button class="card work" type="button" data-cat="poster-logo" data-open="d-lapak" aria-label="Lapak Baca Logo Design"><span class="thumb"><img src="https://i.ibb.co.com/HLPw5dxM/5.png" data-alt="" alt="Lapak Baca Logo Design" width="800" height="600" loading="lazy" referrerpolicy="no-referrer" onerror="imgFail(this)"></span><span class="body"><span class="tag">2026</span><strong>Lapak Baca Logo Design</strong></span></button>
+<button class="card work" type="button" data-cat="digital-art" data-open="d-bahrul" aria-label="Bahrul &#x27;Ulum Tower and Mosque"><span class="thumb"><img src="https://i.ibb.co.com/0RgJyCRx/3.png" data-alt="" alt="Bahrul &#x27;Ulum Tower and Mosque" width="800" height="600" loading="lazy" referrerpolicy="no-referrer" onerror="imgFail(this)"></span><span class="body"><span class="tag">2024</span><strong>Bahrul 'Ulum Tower and Mosque</strong></span></button>
+<button class="card work" type="button" data-cat="digital-art" data-open="d-bird" aria-label="Songbird Illustration"><span class="thumb"><img src="https://i.ibb.co.com/Xchv6t7/6.png" data-alt="" alt="Songbird Illustration" width="800" height="600" loading="lazy" referrerpolicy="no-referrer" onerror="imgFail(this)"></span><span class="body"><span class="tag">2026</span><strong>Songbird Illustration</strong></span></button>
+<a class="card work" data-cat="ui-ux" href="https://frexxdzy-gaming-gear.vercel.app" target="_blank" rel="noopener" aria-label="Gaming Gear Online Store, UI/UX design"><span class="thumb"><img src="assets/gaming-gear.webp" alt="Gaming Gear Online Store preview" width="1200" height="675" loading="lazy"></span><span class="body"><span class="tag">UI/UX</span><strong>Gaming Gear Online Store</strong></span></a>
+    </div>
+    <div class="collab">
+      <h3 class="display"><span class="l-en">Community collaborations</span><span class="l-id">Kolaborasi komunitas</span></h3>
+      <div class="collab-grid">
+<figure><img src="https://i.ibb.co.com/k2C1L8H8/3.png" alt="Vector art for an e-sport Indonesia collaboration" width="800" height="600" loading="lazy" referrerpolicy="no-referrer" onerror="imgFail(this)"><figcaption><span class="l-en">Vector art for an e-sport Indonesia collaboration</span><span class="l-id">Vector art untuk kolaborasi e-sport Indonesia</span><br><small><span class="l-en">With Digital Art Community Indonesia</span><span class="l-id">Bersama Digital Art Community Indonesia</span></small></figcaption></figure>
+<figure><img src="https://i.ibb.co.com/yFGsYHDB/1.png" alt="Red and blue art style collaboration" width="800" height="600" loading="lazy" referrerpolicy="no-referrer" onerror="imgFail(this)"><figcaption><span class="l-en">Red and blue art style collaboration</span><span class="l-id">Kolaborasi gaya seni merah dan biru</span><br><small><span class="l-en">With Digital Art Community Indonesia</span><span class="l-id">Bersama Digital Art Community Indonesia</span></small></figcaption></figure>
+<figure><img src="https://i.ibb.co.com/cK1FLzkn/2.png" alt="Governor collaboration vector art" width="800" height="600" loading="lazy" referrerpolicy="no-referrer" onerror="imgFail(this)"><figcaption><span class="l-en">Governor collaboration vector art</span><span class="l-id">Vector art kolaborasi gubernur</span><br><small><span class="l-en">With Digital Art Community Indonesia</span><span class="l-id">Bersama Digital Art Community Indonesia</span></small></figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <h3 class="display"><span class="l-en">What I can do for you</span><span class="l-id">Yang bisa saya kerjakan untuk Anda</span></h3>
+        <ul class="services">
+          <li><strong><span class="l-en">Websites and landing pages</span><span class="l-id">Website dan landing page</span></strong><span class="d"><span class="l-en">Fast, mobile-friendly sites for businesses and organizations.</span><span class="l-id">Situs cepat dan ramah ponsel untuk bisnis dan organisasi.</span></span></li>
+          <li><strong><span class="l-en">Web apps and tools</span><span class="l-id">Aplikasi web dan tools</span></strong><span class="d"><span class="l-en">Calculators, cashier systems, and dashboards built around how your business works.</span><span class="l-id">Kalkulator, sistem kasir, dan dashboard yang dibuat sesuai cara kerja bisnis Anda.</span></span></li>
+          <li><strong><span class="l-en">Logo, poster, and branding design</span><span class="l-id">Desain logo, poster, dan branding</span></strong><span class="d"><span class="l-en">Visuals that look consistent from your sign to your screen.</span><span class="l-id">Visual yang konsisten dari papan nama sampai layar.</span></span></li>
+          <li><strong><span class="l-en">UI/UX design in Figma</span><span class="l-id">Desain UI/UX di Figma</span></strong><span class="d"><span class="l-en">Screens you can review and approve before any code is written.</span><span class="l-id">Tampilan yang bisa Anda tinjau dan setujui sebelum kode ditulis.</span></span></li>
+          <li><strong><span class="l-en">Bug fixes and cleanup</span><span class="l-id">Perbaikan bug dan perapian</span></strong><span class="d"><span class="l-en">HTML, CSS, JavaScript, and MySQL problems, found and explained.</span><span class="l-id">Masalah HTML, CSS, JavaScript, dan MySQL, ditemukan dan dijelaskan.</span></span></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="display"><span class="l-en">Tools</span><span class="l-id">Perangkat</span></h3>
+        <div class="tool-group"><h4><span class="l-en">DEVELOPMENT</span><span class="l-id">PENGEMBANGAN</span></h4><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Tailwind CSS</li><li>PHP</li><li>MySQL</li><li>Java (Swing)</li><li>Python</li><li>Streamlit</li><li>Supabase</li><li>Git and GitHub</li><li>Vercel</li></ul></div>
+        <div class="tool-group"><h4><span class="l-en">DESIGN</span><span class="l-id">DESAIN</span></h4><ul class="chips"><li>Figma</li><li>Adobe Illustrator</li><li>Adobe Photoshop</li><li>Canva</li><li>Lightroom Mobile</li><li>PicSay PRO</li></ul></div>
+      </div>
+    </div>
+    <ol class="steps">
+      <li><strong><span class="l-en">1. Talk</span><span class="l-id">1. Diskusi</span></strong><span><span class="l-en">We agree on scope, price, and timeline.</span><span class="l-id">Kita sepakati lingkup, harga, dan waktu.</span></span></li>
+      <li><strong><span class="l-en">2. Design</span><span class="l-id">2. Desain</span></strong><span><span class="l-en">You see the layout before anything is built.</span><span class="l-id">Anda melihat tata letak sebelum apa pun dibangun.</span></span></li>
+      <li><strong><span class="l-en">3. Build</span><span class="l-id">3. Bangun</span></strong><span><span class="l-en">I code it and show progress along the way.</span><span class="l-id">Saya menulis kodenya dan menunjukkan progres.</span></span></li>
+      <li><strong><span class="l-en">4. Launch</span><span class="l-id">4. Rilis</span></strong><span><span class="l-en">Handover with a short guide.</span><span class="l-id">Serah terima dengan panduan singkat.</span></span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2 class="display" style="font-size:clamp(42px,6vw,76px);margin-bottom:24px"><span class="l-en">About me</span><span class="l-id">Tentang saya</span></h2>
+      <p><span class="l-en">I'm Muhammad Widyan Ferdiansyah, an Informatics Engineering student at Universitas Hasyim Asy'ari Tebuireng Jombang. I started with traditional drawing as a kid and later moved into digital illustration, graphic design, and UI/UX.</span><span class="l-id">Saya Muhammad Widyan Ferdiansyah, mahasiswa Teknik Informatika di Universitas Hasyim Asy'ari Tebuireng Jombang. Saya mulai dari menggambar tradisional sejak kecil, lalu berkembang ke ilustrasi digital, desain grafis, dan UI/UX.</span></p>
+      <p><span class="l-en">Studying informatics added the other half: I now code what I design. That lets me take a small business from logo and layout all the way to a working website or app, and I built a point-of-sale system for a local coffee shop along the way.</span><span class="l-id">Kuliah informatika menambah sisi lainnya: sekarang saya menulis kode untuk apa yang saya desain. Dengan begitu saya bisa membawa usaha kecil dari logo dan tata letak sampai website atau aplikasi yang berjalan, dan saya sudah membangun sistem kasir untuk sebuah kedai kopi lokal.</span></p>
+    </div>
+    <ul class="timeline">
+      <li><span class="when"><span class="l-en">2025 to now</span><span class="l-id">2025 sampai sekarang</span></span><strong><span class="l-en">Informatics Engineering (S1)</span><span class="l-id">Teknik Informatika (S1)</span></strong><span class="s">Universitas Hasyim Asy'ari Tebuireng Jombang</span></li>
+      <li><span class="when">2020 - 2024</span><strong>Madrasah Tsanawiyah and Aliyah</strong><span class="s">Fattah Hasyim Bahrul 'Ulum Tambakberas Jombang</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <h2 class="display" style="font-size:clamp(42px,6vw,76px)"><span class="l-en">Let's work together</span><span class="l-id">Mari bekerja sama</span></h2>
+      <p><span class="l-en">Tell me what you need and I will reply with a clear scope, price, and timeline.</span><span class="l-id">Ceritakan kebutuhan Anda dan saya akan membalas dengan lingkup, harga, dan waktu pengerjaan yang jelas.</span></p>
+      <div class="btns">
+        <a class="btn primary" href="https://contra.com/muhammad_widyan_ferdian_w940bsn0" target="_blank" rel="noopener">Contra</a>
+        <a class="btn ghost" href="https://wa.me/6285789471457" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn ghost" href="https://fastwork.com/user/xl7tvw" target="_blank" rel="noopener">Fastwork</a>
+        <a class="btn ghost" href="https://github.com/frexxdzy870-spec" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="mailto:ferdisain@gmail.com">Email</a>
+      </div>
+      <p class="place">Jombang, East Java, Indonesia</p>
+    </div>
+    <form class="msg" id="msgForm" novalidate>
+      <h3 class="display"><span class="l-en">Send a message</span><span class="l-id">Kirim pesan</span></h3>
+      <label><span class="l-en">Your name</span><span class="l-id">Nama Anda</span><input type="text" id="fName" autocomplete="name"></label>
+      <label><span class="l-en">What do you need?</span><span class="l-id">Apa kebutuhan Anda?</span>
+        <select id="fType">
+          <option>Website / landing page</option>
+          <option>Web app / tool</option>
+          <option>Logo / poster design</option>
+          <option>UI/UX design</option>
+          <option>Bug fix</option>
+          <option>Other / Lainnya</option>
+        </select>
+      </label>
+      <label><span class="l-en">Details</span><span class="l-id">Detail</span><textarea id="fMsg" data-ph-en="Describe your project, budget, and deadline." data-ph-id="Jelaskan proyek, anggaran, dan tenggat Anda."></textarea></label>
+      <button class="btn primary" type="submit"><span class="l-en">Send via WhatsApp</span><span class="l-id">Kirim lewat WhatsApp</span></button>
+      <p class="hint" id="fHint"><span class="l-en">This opens WhatsApp with your message ready to send.</span><span class="l-id">Ini akan membuka WhatsApp dengan pesan yang siap dikirim.</span></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Muhammad Widyan Ferdiansyah</span>
+    <span><span class="l-en">Built with plain HTML, CSS, and JavaScript.</span><span class="l-id">Dibuat dengan HTML, CSS, dan JavaScript murni.</span></span>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Project details">
+  <div class="modal-box" id="modalBox"><button class="close" id="modalClose" type="button" aria-label="Close">&times;</button><div id="modalBody" style="display:contents"></div></div>
+</div>
+<div id="details">
+<div hidden id="d-bali"><div class="shot"><img src="https://i.ibb.co.com/Jw26t4bn/Tanpa-judul-Konten-Twitter.png" data-alt="https://i.ibb.co.com/Jw26t4bn/Tanpa-judul-Konten-Twitter.png5" alt="Balinese Leak and Barong Vector Art" referrerpolicy="no-referrer" onerror="imgFail(this)"></div><div class="modal-info"><p class="tag">2024</p><h3 class="display">Balinese Leak and Barong Vector Art</h3><p><span class="l-en">Traditional Balinese vector art with highly detailed line work and rich gradients, blending the mystical side of Balinese culture with a precise modern look.</span><span class="l-id">Seni vektor tradisional Bali dengan garis yang sangat detail dan gradasi warna yang kaya, memadukan sisi mistis budaya Bali dengan tampilan modern yang presisi.</span></p><h4><span class="l-en">Made with</span><span class="l-id">Dibuat dengan</span></h4><ul class="chips"><li>Adobe Illustrator</li><li>Photoshop</li><li>Infinite Design</li></ul><h4><span class="l-en">Highlights</span><span class="l-id">Poin utama</span></h4><ul class="plain"><li><span class="l-en">High-precision vector shading</span><span class="l-id">Shading vektor presisi tinggi</span></li><li><span class="l-en">Intricate traditional ornament lines</span><span class="l-id">Garis ornamen tradisional yang rumit</span></li><li><span class="l-en">Modern commercial art style</span><span class="l-id">Gaya seni komersial modern</span></li></ul><h4><span class="l-en">Project note</span><span class="l-id">Catatan proyek</span></h4><p><span class="l-en">Personal art and cultural exploration</span><span class="l-id">Karya pribadi dan eksplorasi budaya</span></p></div></div>
+<div hidden id="d-firmino"><div class="shot"><img src="https://i.ibb.co.com/d0Sx1bdL/2.png" data-alt="" alt="Dynamic Sports Poster Collage" referrerpolicy="no-referrer" onerror="imgFail(this)"></div><div class="modal-info"><p class="tag">2025</p><h3 class="display">Dynamic Sports Poster Collage</h3><p><span class="l-en">An energetic sports poster celebrating Roberto Firmino's career at Liverpool, mixing grunge texture, collage, bold expressive type, and dramatic color grading.</span><span class="l-id">Poster olahraga penuh energi untuk memperingati karier Roberto Firmino di Liverpool, memadukan tekstur grunge, kolase, tipografi tebal ekspresif, dan color grading dramatis.</span></p><h4><span class="l-en">Made with</span><span class="l-id">Dibuat dengan</span></h4><ul class="chips"><li>Photoshop</li><li>Lightroom</li><li>Canva</li></ul><h4><span class="l-en">Highlights</span><span class="l-id">Poin utama</span></h4><ul class="plain"><li><span class="l-en">Grunge effects and dynamic texture</span><span class="l-id">Efek grunge dan tekstur dinamis</span></li><li><span class="l-en">Bold, aggressive sports typography</span><span class="l-id">Tipografi olahraga yang tebal dan agresif</span></li><li><span class="l-en">Neon red and glowing gold gradients</span><span class="l-id">Gradasi merah neon dan emas menyala</span></li></ul><h4><span class="l-en">Project note</span><span class="l-id">Catatan proyek</span></h4><p><span class="l-en">Fan art, personal project</span><span class="l-id">Fan art, proyek pribadi</span></p></div></div>
+<div hidden id="d-cup"><div class="shot"><img src="https://i.ibb.co.com/n8k9d212/4.png" data-alt="" alt="Cultural Cup Packaging Mockup" referrerpolicy="no-referrer" onerror="imgFail(this)"></div><div class="modal-info"><p class="tag">2026</p><h3 class="display">Cultural Cup Packaging Mockup</h3><p><span class="l-en">A packaging mockup for a plastic cup carrying a gold and red Balinese Barong mask illustration, giving an everyday product an ethnic look that suits export.</span><span class="l-id">Mockup kemasan cawan plastik dengan ilustrasi topeng Barong Bali emas dan merah, memberi produk sehari-hari tampilan etnik yang layak ekspor.</span></p><h4><span class="l-en">Made with</span><span class="l-id">Dibuat dengan</span></h4><ul class="chips"><li>Adobe Illustrator</li><li>Photoshop</li><li>Canva</li></ul><h4><span class="l-en">Highlights</span><span class="l-id">Poin utama</span></h4><ul class="plain"><li><span class="l-en">Ethnic packaging design</span><span class="l-id">Desain kemasan bernuansa etnik</span></li><li><span class="l-en">Realistic product mockup</span><span class="l-id">Mockup produk yang realistis</span></li><li><span class="l-en">Print-ready modern packaging</span><span class="l-id">Kemasan modern siap cetak</span></li></ul><h4><span class="l-en">Project note</span><span class="l-id">Catatan proyek</span></h4><p><span class="l-en">Concept project, not a commissioned rebrand</span><span class="l-id">Proyek konsep, bukan rebranding pesanan klien</span></p></div></div>
+<div hidden id="d-lapak"><div class="shot"><img src="https://i.ibb.co.com/HLPw5dxM/5.png" data-alt="" alt="Lapak Baca Logo Design" referrerpolicy="no-referrer" onerror="imgFail(this)"></div><div class="modal-info"><p class="tag">2026</p><h3 class="display">Lapak Baca Logo Design</h3><p><span class="l-en">A logo for the Lapak Baca reading community at UNHASY: simple lettering, a bento-grid look, and a solid red, black, and white palette.</span><span class="l-id">Logo untuk komunitas Lapak Baca di UNHASY: huruf yang sederhana, tampilan bento grid, dan palet merah, hitam, dan putih yang solid.</span></p><h4><span class="l-en">Made with</span><span class="l-id">Dibuat dengan</span></h4><ul class="chips"><li>Canva</li><li>Adobe Illustrator</li></ul><h4><span class="l-en">Highlights</span><span class="l-id">Poin utama</span></h4><ul class="plain"><li><span class="l-en">Built on a lettermark logo</span><span class="l-id">Berbasis logo lettermark</span></li><li><span class="l-en">Solid red, black, and white palette</span><span class="l-id">Palet merah, hitam, dan putih yang solid</span></li><li><span class="l-en">Elegant and simple feel</span><span class="l-id">Kesan elegan dan sederhana</span></li></ul><h4><span class="l-en">Project note</span><span class="l-id">Catatan proyek</span></h4><p><span class="l-en">For the Lapak Baca community, Universitas Hasyim Asy'ari Tebuireng Jombang</span><span class="l-id">Untuk komunitas Lapak Baca, Universitas Hasyim Asy'ari Tebuireng Jombang</span></p></div></div>
+<div hidden id="d-bahrul"><div class="shot"><img src="https://i.ibb.co.com/0RgJyCRx/3.png" data-alt="" alt="Bahrul &#x27;Ulum Tower and Mosque" referrerpolicy="no-referrer" onerror="imgFail(this)"></div><div class="modal-info"><p class="tag">2024</p><h3 class="display">Bahrul 'Ulum Tower and Mosque</h3><p><span class="l-en">Architectural vector art of the Bahrul 'Ulum Tambakberas pesantren in Jombang: the mosque dome, a precise tower, and a calm Sufi aurora sky.</span><span class="l-id">Vector art arsitektur Pondok Pesantren Bahrul 'Ulum Tambakberas Jombang: kubah masjid, menara yang presisi, dan langit aurora sufi yang tenang.</span></p><h4><span class="l-en">Made with</span><span class="l-id">Dibuat dengan</span></h4><ul class="chips"><li>Adobe Illustrator</li><li>PicSay PRO</li><li>Photoshop</li></ul><h4><span class="l-en">Highlights</span><span class="l-id">Poin utama</span></h4><ul class="plain"><li><span class="l-en">Precise 2D architecture</span><span class="l-id">Arsitektur 2D yang presisi</span></li><li><span class="l-en">A calm Sufi-inspired sky gradient</span><span class="l-id">Gradasi langit bernuansa sufi yang tenang</span></li><li><span class="l-en">Dome calligraphy details</span><span class="l-id">Detail kaligrafi pada kubah</span></li></ul><h4><span class="l-en">Project note</span><span class="l-id">Catatan proyek</span></h4><p><span class="l-en">Alumni tribute</span><span class="l-id">Persembahan alumni</span></p></div></div>
+<div hidden id="d-bird"><div class="shot"><img src="https://i.ibb.co.com/Xchv6t7/6.png" data-alt="" alt="Songbird Illustration" referrerpolicy="no-referrer" onerror="imgFail(this)"></div><div class="modal-info"><p class="tag">2026</p><h3 class="display">Songbird Illustration</h3><p><span class="l-en">A vector songbird drawn with a stylus and wrapped in ornaments that make it look proud as it sings.</span><span class="l-id">Ilustrasi vektor burung kicau yang digambar dengan stylus dan dibalut ornamen sehingga tampak gagah saat berkicau.</span></p><h4><span class="l-en">Made with</span><span class="l-id">Dibuat dengan</span></h4><ul class="chips"><li>Canva Pro</li><li>Photoshop</li><li>Infinite Design</li></ul><h4><span class="l-en">Highlights</span><span class="l-id">Poin utama</span></h4><ul class="plain"><li><span class="l-en">Vector illustration</span><span class="l-id">Ilustrasi vektor</span></li><li><span class="l-en">Songbird enthusiast theme</span><span class="l-id">Bertema penggemar burung kicau</span></li></ul><h4><span class="l-en">Project note</span><span class="l-id">Catatan proyek</span></h4><p><span class="l-en">For the Kicau Mania Jombang community</span><span class="l-id">Untuk komunitas Kicau Mania Jombang</span></p></div></div>
+</div>
+
+<script>
+(function () {
+  var html = document.documentElement;
+  var WA = "6285789471457";
+
+  /* language */
+  function applyLang(l) {
+    html.setAttribute('data-lang', l);
+    html.lang = l;
+    document.querySelectorAll('[data-setlang]').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-setlang') === l ? 'true' : 'false');
+    });
+    document.querySelectorAll('[data-ph-en]').forEach(function (el) {
+      el.setAttribute('placeholder', el.getAttribute(l === 'id' ? 'data-ph-id' : 'data-ph-en'));
+    });
+  }
+  document.querySelectorAll('[data-setlang]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var l = b.getAttribute('data-setlang');
+      applyLang(l);
+      try { localStorage.setItem('lang', l); } catch (e) {}
+    });
+  });
+  applyLang(html.getAttribute('data-lang') || 'en');
+
+  /* mobile nav */
+  var nav = document.getElementById('nav'), navBtn = document.getElementById('navBtn');
+  navBtn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    navBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') { nav.classList.remove('open'); navBtn.setAttribute('aria-expanded', 'false'); }
+  });
+
+  /* design filter */
+  var works = document.querySelectorAll('#works .work');
+  document.querySelectorAll('.flt').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-filter');
+      document.querySelectorAll('.flt').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      works.forEach(function (w) {
+        if (f === 'all' || w.getAttribute('data-cat') === f) { w.removeAttribute('hidden'); }
+        else { w.setAttribute('hidden', ''); }
+      });
+    });
+  });
+
+  /* design modal */
+  var modal = document.getElementById('modal'), body = document.getElementById('modalBody'), lastTrigger = null;
+  function openModal(id, trigger) {
+    var src = document.getElementById(id);
+    if (!src) { return; }
+    body.innerHTML = src.innerHTML;
+    lastTrigger = trigger;
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal() {
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+    body.innerHTML = '';
+    if (lastTrigger) { lastTrigger.focus(); }
+  }
+  document.querySelectorAll('[data-open]').forEach(function (btn) {
+    btn.addEventListener('click', function () { openModal(btn.getAttribute('data-open'), btn); });
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function (e) { if (e.target === modal) { closeModal(); } });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && modal.classList.contains('open')) { closeModal(); } });
+
+  /* contact form -> WhatsApp */
+  document.getElementById('msgForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('fName').value.trim();
+    var type = document.getElementById('fType').value;
+    var msg = document.getElementById('fMsg').value.trim();
+    var hint = document.getElementById('fHint');
+    if (!msg) {
+      hint.style.color = '#ffffff';
+      document.getElementById('fMsg').focus();
+      return;
+    }
+    hint.style.color = '';
+    var text = 'Hi Widyan, I found your portfolio.\n' +
+      (name ? 'Name: ' + name + '\n' : '') +
+      'Project type: ' + type + '\n' +
+      'Details: ' + msg;
+    window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
+  });
+})();
+</script>
+</body>
+</html>
